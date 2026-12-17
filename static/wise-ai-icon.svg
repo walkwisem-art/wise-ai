@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>WISE AI</title>
+  <rect width="512" height="512" rx="112" fill="#0b1020"/>
+  <path d="M92 124 157 342 224 202 286 342 414 124" fill="none" stroke="#b7f36b" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+  <text x="256" y="431" fill="#f2f5fc" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="8" text-anchor="middle">WISE AI</text>
+</svg>
